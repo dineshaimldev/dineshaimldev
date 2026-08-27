@@ -27,6 +27,20 @@ Final-year **AI/ML Engineering student** with proven expertise in building **end
 
 ---
 
+## 📊 GitHub Analytics
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dineshaimldev&show_icons=true&theme=radical&count_private=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dineshaimldev&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9)
+
+![Streak Stats](https://github-readme-streak-stats.herokuapp.com/?user=dineshaimldev&theme=radical&hide_border=true&background=0d1117&stroke=58a6ff&ring=58a6ff&fire=FFD700&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=58a6ff&sideLabels=58a6ff)
+
+</div>
+
+---
+
 ## 🎓 Education & Credentials
 
 ### 🎯 Degree
@@ -75,6 +89,8 @@ SNS College of Technology, Coimbatore | Aug 2023 – May 2027
 ### 1️⃣ **NeuralVault — Enterprise RAG System** ⭐⭐⭐
 *Python · LangChain · FastAPI · ChromaDB · Ollama · Redis · React · Docker*
 
+🔗 **[Backend](https://github.com/dineshaimldev/neuralvault-backend)** | **[Frontend](https://github.com/dineshaimldev/neuralvault-frontend)**
+
 **Impact:** Production-grade multi-tenant RAG system deployed in enterprise environment
 
 **Architecture & Features:**
@@ -110,6 +126,8 @@ SNS College of Technology, Coimbatore | Aug 2023 – May 2027
 ### 2️⃣ **AutoML Framework — End-to-End Pipeline**
 *Python · Scikit-learn · Optuna · MLflow · FastAPI · React · Docker*
 
+🔗 **[Repository](https://github.com/dineshaimldev/AutoML-Framework)**
+
 **Impact:** Fully automated machine learning workflow reducing model development time by 80%
 
 **Architecture:**
@@ -140,6 +158,8 @@ Raw CSV → Preprocessing → Bayesian Search → Evaluation → Reports → Ser
 
 ### 3️⃣ **Plant Disease Detection — CNN**
 *Python · PyTorch · Flask · OpenCV · Real-time Inference*
+
+🔗 **[Repository](https://github.com/dineshaimldev/plant-disease)**
 
 **Impact:** Production computer vision system for agricultural AI
 
@@ -218,42 +238,31 @@ Collaboration      → Kaggle, HuggingFace Hub
 
 ---
 
-## 📊 Portfolio Highlights
+## 📚 Complete Repository Ecosystem
 
-### Repository Ecosystem
-
-#### 🧠 **AI & Deep Learning**
+### 🧠 **AI & Deep Learning**
 - **[AutoML-Framework](https://github.com/dineshaimldev/AutoML-Framework)** — Bayesian hyperparameter search with Optuna, SHAP explainability, MLflow tracking
 - **[DL-PyTorch](https://github.com/dineshaimldev/DL-PyTorch)** — Tensor operations, neural networks, CNNs for MNIST (96% accuracy)
 - **[LLM-Basics](https://github.com/dineshaimldev/LLM-Basics)** — Transformer architecture, attention mechanisms, fine-tuning fundamentals
 - **[Own-LLMBuild](https://github.com/dineshaimldev/Own-LLMBuild)** — Custom LLM development, tokenization, training pipelines
 - **[VECTOR-DB](https://github.com/dineshaimldev/VECTOR-DB)** — Vector indexing, semantic search, FAISS/Pinecone integration
 
-#### 🌐 **Full-Stack Applications**
+### 🌐 **Full-Stack Applications**
 - **[neuralvault-backend](https://github.com/dineshaimldev/neuralvault-backend)** — FastAPI RAG system with async processing
 - **[neuralvault-frontend](https://github.com/dineshaimldev/neuralvault-frontend)** — React dashboard with 7 integrated pages
 - **[AutoML-Chat-UI](https://github.com/dineshaimldev/AutoML-Chat-UI)** — Interactive TypeScript/React chat interface
 - **[plant-disease](https://github.com/dineshaimldev/plant-disease)** — CNN-based agricultural AI web app
 
-#### 📊 **Data Science & Specializations**
+### 📊 **Data Science & Specializations**
 - **[Data-Analysis](https://github.com/dineshaimldev/Data-Analysis)** — Comprehensive data analysis workflows
 - **[Spam-Classifier](https://github.com/dineshaimldev/Spam-Classifier)** — NLP classification system
 - **[Agro-Gpt](https://github.com/dineshaimldev/Agro-Gpt)** — Agricultural AI solutions
 - **[AI-DA](https://github.com/dineshaimldev/AI-DA)** — Advanced data analytics
 
-#### 📚 **Learning & DSA**
+### 📚 **Learning & DSA**
 - **[LeetCode-DSA](https://github.com/dineshaimldev/LeetCode-DSA)** — Algorithm solutions and data structures
 - **[Machine-Learning_01](https://github.com/dineshaimldev/Machine-Learning_01)** — Core ML implementations
-
-### 📈 GitHub Statistics
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dineshaimldev&show_icons=true&theme=radical&count_private=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dineshaimldev&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9)
-
-</div>
+- **[HackerRank-Exercise](https://github.com/dineshaimldev/HackerRank-Exercise)** — Competitive programming solutions
 
 ---
 
@@ -342,6 +351,18 @@ Collaboration      → Kaggle, HuggingFace Hub
 
 ---
 
+## 🔗 Quick Links
+
+| Resource | Link |
+|----------|------|
+| GitHub Profile | [github.com/dineshaimldev](https://github.com/dineshaimldev) |
+| LinkedIn | [linkedin.com/in/dineshaimldev](https://linkedin.com/in/dineshaimldev) |
+| Email | dineshaimldev@gmail.com |
+| Kaggle | [kaggle.com/dineshaimldev](https://kaggle.com/dineshaimldev) |
+| HuggingFace | [huggingface.co/dineshaimldev](https://huggingface.co/dineshaimldev) |
+
+---
+
 ## 🤝 Let's Connect
 
 <div align="center">
@@ -360,6 +381,7 @@ Collaboration      → Kaggle, HuggingFace Hub
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dineshaimldev@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dineshaimldev)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dineshaimldev)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://kaggle.com/dineshaimldev)
 
 </div>
 
@@ -420,6 +442,6 @@ All projects unless stated otherwise are under MIT License. Feel free to:
 
 **Last Updated:** August 2026 | **Status:** 🟢 Open to Opportunities
 
-*P.S. — Check out [NeuralVault](https://github.com/dineshaimldev/neuralvault-backend) and [AutoML-Framework](https://github.com/dineshaimldev/AutoML-Framework) for production-grade examples of my work.*
+*Check out [NeuralVault](https://github.com/dineshaimldev/neuralvault-backend) and [AutoML-Framework](https://github.com/dineshaimldev/AutoML-Framework) for production-grade examples of full-stack ML systems.*
 
 </div>
